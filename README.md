@@ -18,8 +18,11 @@ pip install -r requirements.txt
 GOOGLE_MAPS_API_KEY=kendi_api_anahtariniz
 
 ## Çalıştırma
+
+\`\`\`
 python data_prep.py
 streamlit run app.py
+\`\`\`
 
 
 ## Kullanılan Senaryo
