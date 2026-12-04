@@ -1,13 +1,13 @@
-isim,"Bursa Anadolu Lisesi, Bursa","Bursa Kız Lisesi, Bursa","Bursa Lisesi, Tophane, Bursa","Bursa Fen Lisesi, Bursa","Osmangazi Anadolu Lisesi, Bursa","Ulubatlı Hasan Anadolu Lisesi, Yıldırım, Bursa","Çamlıca Anadolu Lisesi, Nilüfer, Bursa","Gazi Anadolu Lisesi, Bursa","Bursa Merkez Anadolu İmam Hatip Lisesi, Yıldırım, Bursa","Çelebi Mehmet Anadolu Lisesi, Bursa","Ali Osman Sönmez Anadolu Lisesi, Bursa","Gürsu Borsa İstanbul Anadolu Lisesi, Gürsu, Bursa"
-"Bursa Anadolu Lisesi, Bursa",0.0,5.728,5.221,12.626,8.227,10.375,5.476,8.227,6.931,6.173,11.406,17.531
-"Bursa Kız Lisesi, Bursa",8.118,0.0,1.266,18.856,14.468,6.756,13.436,14.468,2.893,1.001,13.244,15.477
-"Bursa Lisesi, Tophane, Bursa",5.398,1.255,0.0,17.861,13.473,7.456,8.986,13.473,3.592,1.7,13.943,16.177
-"Bursa Fen Lisesi, Bursa",11.834,17.415,17.125,0.0,8.88,21.846,9.002,8.88,18.401,19.1,23.008,37.825
-"Osmangazi Anadolu Lisesi, Bursa",7.681,13.262,12.971,11.185,0.0,17.693,8.776,0.0,14.248,14.947,16.683,31.5
-"Ulubatlı Hasan Anadolu Lisesi, Yıldırım, Bursa",11.121,5.619,8.017,21.859,17.471,0.0,16.439,17.471,3.653,4.776,16.247,10.995
-"Çamlıca Anadolu Lisesi, Nilüfer, Bursa",6.037,11.617,11.327,9.267,7.829,16.048,0.0,7.829,12.604,13.303,16.849,22.974
-"Gazi Anadolu Lisesi, Bursa",7.681,13.262,12.971,11.185,0.0,17.693,8.776,0.0,14.248,14.947,16.683,31.5
-"Bursa Merkez Anadolu İmam Hatip Lisesi, Yıldırım, Bursa",7.98,3.236,3.786,18.717,14.33,4.317,13.298,14.33,0.0,2.394,13.106,13.038
-"Çelebi Mehmet Anadolu Lisesi, Bursa",8.88,0.842,2.611,19.617,15.23,5.197,14.198,15.23,3.055,0.0,14.006,15.456
-"Ali Osman Sönmez Anadolu Lisesi, Bursa",10.595,10.455,10.165,21.588,17.2,14.037,16.168,17.2,10.593,11.292,0.0,15.338
-"Gürsu Borsa İstanbul Anadolu Lisesi, Gürsu, Bursa",19.297,15.643,16.192,30.034,31.851,10.499,24.615,31.851,13.014,14.801,23.89,0.0
+isim,"Bursa Anadolu Lisesi, Bursa","Bursa Kız Lisesi, Bursa","Bursa Lisesi, Tophane, Bursa","Bursa Fen Lisesi, Bursa","Osmangazi Gazi Anadolu Lisesi, Akpınar Mahallesi, Armağan Caddesi No:1, Osmangazi, Bursa, Türkiye","Ulubatlı Hasan Anadolu Lisesi, Yıldırım, Bursa","Çamlıca Anadolu Lisesi, Nilüfer, Bursa","Bursa Hürriyet Anadolu Lisesi, Hürriyet Mahallesi 11. Okul Sokak No:5, Osmangazi, Bursa, Türkiye","Bursa Merkez Anadolu İmam Hatip Lisesi, Yıldırım, Bursa","Çelebi Mehmet Anadolu Lisesi, Bursa","Ali Osman Sönmez Anadolu Lisesi, Bursa","Gürsu Borsa İstanbul Anadolu Lisesi, Gürsu, Bursa"
+"Bursa Anadolu Lisesi, Bursa",0.0,5.728,5.221,12.626,8.227,10.375,5.476,3.476,6.931,6.173,11.406,17.531
+"Bursa Kız Lisesi, Bursa",8.118,0.0,1.266,18.856,14.468,6.756,13.436,9.718,2.893,1.001,13.244,15.477
+"Bursa Lisesi, Tophane, Bursa",5.398,1.255,0.0,17.861,13.473,7.456,8.986,8.723,3.592,1.7,13.943,16.177
+"Bursa Fen Lisesi, Bursa",11.834,17.415,17.125,0.0,8.88,21.846,9.002,11.601,18.401,19.1,23.008,37.825
+"Osmangazi Gazi Anadolu Lisesi, Akpınar Mahallesi, Armağan Caddesi No:1, Osmangazi, Bursa, Türkiye",7.681,13.262,12.971,11.185,0.0,17.693,8.776,5.787,14.248,14.947,16.683,31.5
+"Ulubatlı Hasan Anadolu Lisesi, Yıldırım, Bursa",11.121,5.619,8.017,21.859,17.471,0.0,16.439,12.721,3.653,4.776,16.247,10.995
+"Çamlıca Anadolu Lisesi, Nilüfer, Bursa",6.037,11.617,11.327,9.267,7.829,16.048,0.0,5.804,12.604,13.303,16.849,22.974
+"Bursa Hürriyet Anadolu Lisesi, Hürriyet Mahallesi 11. Okul Sokak No:5, Osmangazi, Bursa, Türkiye",2.524,8.359,7.648,11.994,5.719,12.79,6.574,0.0,9.345,10.044,10.645,17.781
+"Bursa Merkez Anadolu İmam Hatip Lisesi, Yıldırım, Bursa",7.98,3.236,3.786,18.717,14.33,4.317,13.298,9.58,0.0,2.394,13.106,13.038
+"Çelebi Mehmet Anadolu Lisesi, Bursa",8.88,0.842,2.611,19.617,15.23,5.197,14.198,10.479,3.055,0.0,14.006,15.456
+"Ali Osman Sönmez Anadolu Lisesi, Bursa",10.595,10.455,10.165,21.588,17.2,14.037,16.168,10.113,10.593,11.292,0.0,15.338
+"Gürsu Borsa İstanbul Anadolu Lisesi, Gürsu, Bursa",19.297,15.643,16.192,30.034,31.851,10.499,24.615,20.896,13.014,14.801,23.89,0.0
