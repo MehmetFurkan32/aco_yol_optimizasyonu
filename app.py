@@ -18,7 +18,11 @@ mesafe_matrisi = mesafe_df.values
 isimler = okullar_df["isim"].tolist()
 
 st.subheader("Okul Listesi")
-st.dataframe(okullar_df[["isim", "adres", "lat", "lng"]])
+# Okul listesini 1'den başlayacak şekilde göster
+okul_listesi = okullar_df[["isim", "adres", "lat", "lng"]].copy()
+okul_listesi.index = range(1, len(okul_listesi) + 1)
+
+st.dataframe(okul_listesi)
 
 # ---- Parametreler (kenar çubuğu) ----
 st.sidebar.header("ACO Parametreleri")
