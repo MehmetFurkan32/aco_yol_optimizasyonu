@@ -15,8 +15,9 @@ Karınca Kolonisi Algoritması (ACO) kullanarak çözmektedir.
 2. Sanal ortam oluşturup gerekli kütüphaneleri kurun:
 pip install -r requirements.txt
 3. Kendi Google Maps API anahtarınızı alın ve proje kök dizininde bir `.env` dosyası oluşturup içine şunu yazın:
+```
 GOOGLE_MAPS_API_KEY=kendi_api_anahtariniz
-
+```
 ## Çalıştırma
 ``` 
 python data_prep.py
